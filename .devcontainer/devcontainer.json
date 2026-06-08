@@ -1,0 +1,19 @@
+{
+  "name": "Kali Linux Environment",
+  "image": "kalilinux/kali-latest",
+  "features": {},
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-vscode.cpptools",
+        "ms-python.python",
+        "ms-bash.bash-ide-vscode"
+      ],
+      "settings": {}
+    }
+  },
+  "postCreateCommand": "apt-get update && apt-get install -y kali-linux-top10",
+  "remoteUser": "root",
+  "forwardPorts": [],
+  "portsAttributes": {}
+}
